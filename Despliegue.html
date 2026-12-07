@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cacao Andino | Chocolate artesanal</title>
+    <style>
+        /* Diseño general de la página */
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { margin: 0; font-family: Arial, sans-serif; background: #fff8ee; color: #382218; line-height: 1.6; }
+        header { background: #321c15; color: #fff8ee; padding: 18px 7%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+        .marca { font-family: Georgia, serif; font-size: 25px; font-weight: bold; letter-spacing: 1px; }
+        nav { display: flex; flex-wrap: wrap; gap: 20px; }
+        nav a { color: #fff8ee; text-decoration: none; font-size: 14px; }
+        nav a:hover, nav a:focus-visible { text-decoration: underline; }
+        .portada { background: radial-gradient(ellipse at 85% 25%, #824a34, #321c15 75%); color: #fff8ee; padding: 68px 7%; display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 35px; }
+        .etiqueta { text-transform: uppercase; letter-spacing: 3px; font-size: 12px; color: #edba78; font-weight: bold; }
+        h1, h2, h3 { font-family: Georgia, serif; line-height: 1.2; }
+        h1 { font-size: clamp(38px, 6vw, 70px); margin: 14px 0; }
+        h2 { font-size: 34px; margin: 0 0 12px; }
+        .portada p { max-width: 510px; color: #f5dcc7; }
+        .boton { display: inline-block; background: #e8ad69; color: #321c15; text-decoration: none; padding: 12px 20px; border: 0; border-radius: 7px; font-weight: bold; font-size: 15px; cursor: pointer; }
+        .boton:hover { background: #f4c78e; }
+        button:focus-visible, a:focus-visible { outline: 3px solid #b77736; outline-offset: 4px; }
+        .ilustracion { min-height: 270px; display: grid; place-items: center; }
+        .tableta { width: min(260px, 82%); background: #4c271b; border: 10px solid #663923; border-radius: 12px; padding: 8px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; transform: rotate(-12deg); box-shadow: 20px 25px 0 #21110c55; }
+        .tableta span { aspect-ratio: 1; background: linear-gradient(135deg, #996043, #50281b); border: 4px outset #74432e; border-radius: 6px; }
+        main section { padding: 55px 7%; }
+        .intro { color: #725443; margin-top: 0; }
+        .productos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 28px; }
+        .tarjeta { background: #fff; border: 1px solid #eadac8; border-radius: 14px; overflow: hidden; }
+        .visual { min-height: 170px; display: grid; place-items: center; }
+        .oscuro { background: #4b2b20; color: #f2d7ba; }
+        .leche { background: #b77a4f; color: #fff4e5; }
+        .frutos { background: #e5bb95; color: #51291c; }
+        .empaque { width: 102px; height: 138px; border: 2px solid currentColor; outline: 1px solid currentColor; outline-offset: 4px; display: flex; flex-direction: column; justify-content: center; align-items: center; font-family: Georgia, serif; font-size: 26px; text-align: center; transform: rotate(-8deg); }
+        .empaque small { font-size: 10px; letter-spacing: 2px; }
+        .contenido { padding: 20px; }
+        .contenido h3 { margin: 0; font-size: 23px; }
+        .precio { font-weight: bold; font-size: 23px; margin: 10px 0; color: #693c22; }
+        .contenido .boton { width: 100%; }
+        .pedido { margin-top: 25px; padding: 20px; background: #f4e6d5; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; gap: 15px; flex-wrap: wrap; }
+        .pedido p { margin: 3px 0; }
+        .secundario { background: transparent; border: 1px solid #8f6044; color: #51291c; padding: 9px 15px; border-radius: 7px; cursor: pointer; }
+        .nosotros { background: #f0dfca; }
+        .nosotros p { max-width: 800px; }
+        footer { padding: 25px 7%; background: #321c15; color: #f2d7ba; font-size: 14px; }
+        @media (max-width: 740px) { .portada { grid-template-columns: 1fr; padding-top: 42px; } .ilustracion { min-height: 250px; } .productos { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="marca">CACAO ANDINO</div>
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#pedido">Mi pedido</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="portada" id="inicio">
+            <div>
+                <div class="etiqueta">Inspirado en el cacao ecuatoriano</div>
+                <h1>El lado dulce de Ecuador.</h1>
+                <p>Descubre nuestra colección de chocolates artesanales, inspirada en el aroma, la tradición y la riqueza del cacao nacional.</p>
+                <a class="boton" href="#productos">Explorar chocolates</a>
+            </div>
+            <!-- Ilustración de chocolate hecha con CSS -->
+            <div class="ilustracion" aria-hidden="true">
+                <div class="tableta">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos">
+            <h2>Nuestros chocolates</h2>
+            <p class="intro">Tres sabores para disfrutar y compartir. Precios en dólares.</p>
+            <div class="productos">
+                <article class="tarjeta">
+                    <div class="visual oscuro" aria-hidden="true"><div class="empaque"><small>CACAO ANDINO</small>70%<small>OSCURO</small></div></div>
+                    <div class="contenido">
+                        <h3>Chocolate oscuro</h3>
+                        <p>70% cacao, sabor intenso y notas tostadas. Tableta de 80 g.</p>
+                        <p class="precio">$4.50</p>
+                        <button class="boton" onclick="agregar(4.50)">Agregar al pedido</button>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="visual leche" aria-hidden="true"><div class="empaque"><small>CACAO ANDINO</small>45%<small>CON LECHE</small></div></div>
+                    <div class="contenido">
+                        <h3>Chocolate con leche</h3>
+                        <p>Una mezcla suave y cremosa de cacao y leche. Tableta de 80 g.</p>
+                        <p class="precio">$3.75</p>
+                        <button class="boton" onclick="agregar(3.75)">Agregar al pedido</button>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="visual frutos" aria-hidden="true"><div class="empaque"><small>CACAO ANDINO</small>60%<small>ALMENDRAS</small></div></div>
+                    <div class="contenido">
+                        <h3>Chocolate con almendras</h3>
+                        <p>Cacao y almendras crujientes en cada bocado. Tableta de 80 g.</p>
+                        <p class="precio">$5.25</p>
+                        <button class="boton" onclick="agregar(5.25)">Agregar al pedido</button>
+                    </div>
+                </article>
+            </div>
+            <div class="pedido" id="pedido">
+                <div>
+                    <strong>Mi pedido de demostración</strong>
+                    <p id="resumen" aria-live="polite">Productos: 0 | Total: $0.00</p>
+                </div>
+                <button class="secundario" onclick="vaciar()">Vaciar pedido</button>
+            </div>
+        </section>
+
+        <section class="nosotros" id="nosotros">
+            <h2>De la tierra al chocolate</h2>
+            <p>Cacao Andino es una marca ficticia creada para mostrar el potencial del cacao ecuatoriano mediante una tienda web. Nuestra propuesta combina sabores tradicionales, un diseño cálido y una experiencia de compra sencilla.</p>
+            <p><strong>Origen:</strong> Ecuador &nbsp; | &nbsp; <strong>Estilo:</strong> chocolate artesanal</p>
+        </section>
+    </main>
+
+    <footer>Cacao Andino © 2026 · Proyecto académico · No se realizan ventas ni pagos reales.</footer>
+
+    <script>
+        // Variables para contar los productos y calcular el total.
+        let cantidad = 0;
+        let total = 0;
+
+        function agregar(precio) {
+            cantidad = cantidad + 1;
+            total = total + precio;
+            actualizar();
+        }
+
+        function vaciar() {
+            cantidad = 0;
+            total = 0;
+            actualizar();
+        }
+
+        function actualizar() {
+            document.getElementById("resumen").textContent =
+                "Productos: " + cantidad + " | Total: $" + total.toFixed(2);
+        }
+    </script>
+</body>
+</html>
